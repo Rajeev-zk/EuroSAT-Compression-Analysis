@@ -1,0 +1,1 @@
+OpenAI Codex assisted with experiment design, code, Colab execution, W&B logging, verification and report writing. Mixed scores were copied from Colab to seven decimal places. Rebuilt mixed checkpoints matched all three Colab SHA-256 checksums. The included notebook is a reproducible source version with outputs stored separately in results/.
